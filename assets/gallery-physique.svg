@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500">
+  <rect width="620" height="500" fill="#08080a"/><circle cx="430" cy="122" r="160" fill="#b30f1a" opacity=".24"/>
+  <path d="M148 406c23-112 72-177 162-177s139 65 162 177z" fill="#202025"/><circle cx="310" cy="140" r="57" fill="#35261f"/>
+  <path d="M246 121c25-63 101-65 130-2-43 8-85 7-130 2z" fill="#0b0b0d"/><path d="M188 408h244" stroke="#f02b35" stroke-width="8"/>
+  <path d="M70 94h480M70 374h480" stroke="#fff" stroke-opacity=".07" stroke-width="2"/><text x="30" y="70" fill="#fff" font-family="Impact, sans-serif" font-size="46">PHYSIQUE</text>
+</svg>

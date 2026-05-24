@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="EliteGym is a premium fitness club for strength, discipline, and transformation."
+    />
+    <title>EliteGym</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-label="EliteGym intro animation">
+      <div class="loader__mark" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <i></i>
+      </div>
+      <p class="brand-wordmark"><span>ELITE</span><span>GYM</span></p>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <a class="brand" href="#home" aria-label="EliteGym home">
+        <img class="brand__logo" src="assets/elitegymlogo.png" alt="EliteGym logo" />
+        <span class="brand__word brand-wordmark"><span>Elite</span><span>Gym</span></span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#bmi">BMI</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#photos">Photos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn--small btn--red header-cta" href="#contact">Join Now</a>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero__backdrop" aria-hidden="true">
+          <span>ELITE</span>
+        </div>
+        <div class="hero__content reveal">
+          <h1>Build Strength.<br />Become Elite.</h1>
+          <p class="hero__copy">
+            Train with premium equipment, expert coaches, and personalized programs built for real progress.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--red" href="#contact">Start Training</a>
+            <a class="btn btn--ghost" href="#bmi">Calculate BMI</a>
+          </div>
+          <div class="hero__stats" aria-label="EliteGym statistics">
+            <article>
+              <strong class="counter" data-target="1200">0</strong><span>+</span>
+              <p>Members</p>
+            </article>
+            <article>
+              <strong class="counter" data-target="35">0</strong><span>+</span>
+              <p>Trainers</p>
+            </article>
+            <article>
+              <strong class="counter" data-target="10">0</strong><span>+</span>
+              <p>Years Experience</p>
+            </article>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <img src="assets/frontpage.png" alt="Athletes training with weights inside EliteGym" />
+          <div class="hero__plate">
+            <span>Open 24/7</span>
+            <strong>Training Floor</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Why choose <span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span></p>
+          <h2>Luxury environment. Relentless standards.</h2>
+          <p>
+            <span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span> combines serious coaching, precision programming, and a members-only atmosphere built for
+            people who train with intent.
+          </p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="icon-box" aria-hidden="true">01</div>
+            <h3>Premium Equipment</h3>
+            <p>Competition-grade racks, calibrated plates, sled lanes, and machines selected for performance.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-box" aria-hidden="true">02</div>
+            <h3>Personal Coaching</h3>
+            <p>Expert coaches refine your plan, technique, recovery, and progression every step of the way.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-box" aria-hidden="true">03</div>
+            <h3>Strength Programs</h3>
+            <p>Structured tracks for muscle gain, conditioning, fat loss, boxing, mobility, and elite performance.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-box" aria-hidden="true">04</div>
+            <h3>24/7 Access</h3>
+            <p>Train on your schedule with secure access, premium locker rooms, and a focused night-club atmosphere.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section bmi-section" id="bmi">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow">BMI calculator</p>
+            <h2>Measure the start. Build the transformation.</h2>
+          </div>
+          <p>
+            Enter your details to get a BMI estimate, training direction, and a recommended <span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span> coach.
+          </p>
+        </div>
+
+        <div class="bmi-layout">
+          <form class="bmi-form reveal" id="bmiForm">
+            <label>
+              <span>Height in cm</span>
+              <input id="height" type="number" min="80" max="240" placeholder="180" required />
+            </label>
+            <label>
+              <span>Weight in kg</span>
+              <input id="weight" type="number" min="25" max="300" placeholder="82" required />
+            </label>
+            <label>
+              <span>Age</span>
+              <input id="age" type="number" min="12" max="100" placeholder="29" required />
+            </label>
+            <label>
+              <span>Gender</span>
+              <select id="gender" required>
+                <option value="">Select gender</option>
+                <option value="female">Female</option>
+                <option value="male">Male</option>
+                <option value="other">Prefer not to say</option>
+              </select>
+            </label>
+            <button class="btn btn--red" type="submit">Calculate BMI</button>
+          </form>
+
+          <aside class="bmi-result reveal" id="bmiResult" aria-live="polite">
+            <div class="bmi-meter" aria-hidden="true">
+              <svg viewBox="0 0 120 120" role="img">
+                <circle class="bmi-meter__track" cx="60" cy="60" r="50"></circle>
+                <circle class="bmi-meter__value" id="bmiCircle" cx="60" cy="60" r="50"></circle>
+              </svg>
+              <strong id="bmiValue">--</strong>
+            </div>
+            <div class="bmi-result__copy">
+              <p class="eyebrow">Your result</p>
+              <h3 id="bmiCategory">Ready when you are.</h3>
+              <p id="bmiMessage">Calculate your BMI to unlock a tailored training recommendation.</p>
+            </div>
+            <div class="coach-card" id="coachCard">
+              <span>Recommended Coach</span>
+              <h4 id="coachName"><span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span> Coaching Team</h4>
+              <p id="coachSpec">Personalized strength, conditioning, and lifestyle planning.</p>
+              <p id="coachReason">Your result will match you with the coach best suited to your next phase.</p>
+              <a class="btn btn--small btn--ghost" href="#contact">Book Coach</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="programs">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Training programs</p>
+          <h2>Choose your discipline.</h2>
+          <p>Every program is built around measurable progress, coaching feedback, and hard-earned consistency.</p>
+        </div>
+        <div class="program-grid">
+          <article class="program-card reveal">
+            <span>01</span>
+            <h3>Strength Training</h3>
+            <p>Barbell-focused progression for stronger lifts, better mechanics, and dense muscle.</p>
+          </article>
+          <article class="program-card reveal">
+            <span>02</span>
+            <h3>Bodybuilding</h3>
+            <p>Hypertrophy blocks, posing discipline, and nutrition structure for serious physique goals.</p>
+          </article>
+          <article class="program-card reveal">
+            <span>03</span>
+            <h3>Cardio Burn</h3>
+            <p>Conditioning circuits, smart zones, and endurance sessions that keep momentum high.</p>
+          </article>
+          <article class="program-card reveal">
+            <span>04</span>
+            <h3>HIIT</h3>
+            <p>Explosive intervals using sleds, ropes, bikes, and bodyweight work for maximum output.</p>
+          </article>
+          <article class="program-card reveal">
+            <span>05</span>
+            <h3>Boxing</h3>
+            <p>Technique, footwork, bag work, and conditioning for power, speed, and composure.</p>
+          </article>
+          <article class="program-card reveal">
+            <span>06</span>
+            <h3>Mobility & Recovery</h3>
+            <p>Movement quality, joint prep, stretching, and recovery systems that keep you training.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section pricing-section" id="pricing">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow">Membership pricing</p>
+            <h2>Memberships built for commitment.</h2>
+          </div>
+          <div class="billing-toggle" aria-label="Billing period">
+            <button class="active" type="button" data-billing="monthly">Monthly</button>
+            <button type="button" data-billing="yearly">Yearly</button>
+          </div>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Basic</h3>
+            <p class="price"><span data-monthly="29" data-yearly="290">$29</span><small>/month</small></p>
+            <ul>
+              <li>Gym access</li>
+              <li>Locker room</li>
+              <li>Basic equipment access</li>
+            </ul>
+            <a class="btn btn--ghost" href="#contact">Choose Basic</a>
+          </article>
+          <article class="price-card price-card--popular reveal">
+            <div class="popular-badge">Most Popular</div>
+            <h3>Pro</h3>
+            <p class="price"><span data-monthly="49" data-yearly="490">$49</span><small>/month</small></p>
+            <ul>
+              <li>Everything in Basic</li>
+              <li>Group classes</li>
+              <li>Trainer consultation</li>
+              <li>Progress tracking</li>
+            </ul>
+            <a class="btn btn--red" href="#contact">Choose Pro</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>Elite</h3>
+            <p class="price"><span data-monthly="79" data-yearly="790">$79</span><small>/month</small></p>
+            <ul>
+              <li>Everything in Pro</li>
+              <li>Personal trainer</li>
+              <li>Nutrition guidance</li>
+              <li>Priority booking</li>
+            </ul>
+            <a class="btn btn--ghost" href="#contact">Choose Elite</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section trainers-section" id="trainers">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Elite coaches</p>
+          <h2>Trainers who turn intent into results.</h2>
+          <p>Real coaching, sharp accountability, and programming that adapts as you improve.</p>
+        </div>
+        <div class="trainer-grid">
+          <article class="trainer-card reveal">
+            <img src="assets/trainer-david.png" alt="David Stone, Muscle Gain and Strength Coach" />
+            <div>
+              <h3>David Stone</h3>
+              <p>Muscle Gain & Strength Coach</p>
+              <span>12 years experience</span>
+              <a class="btn btn--small btn--ghost" href="#contact">Book Session</a>
+            </div>
+          </article>
+          <article class="trainer-card reveal">
+            <img src="assets/trainer-sarah.png" alt="Sarah Miller, Weight Loss Specialist" />
+            <div>
+              <h3>Sarah Miller</h3>
+              <p>Weight Loss Specialist</p>
+              <span>9 years experience</span>
+              <a class="btn btn--small btn--ghost" href="#contact">Book Session</a>
+            </div>
+          </article>
+          <article class="trainer-card reveal">
+            <img src="assets/trainer-mark.png" alt="Mark Reynolds, Performance and Conditioning Coach" />
+            <div>
+              <h3>Mark Reynolds</h3>
+              <p>Conditioning Coach</p>
+              <span>11 years experience</span>
+              <a class="btn btn--small btn--ghost" href="#contact">Book Session</a>
+            </div>
+          </article>
+          <article class="trainer-card reveal">
+            <img src="assets/trainer-john.png" alt="John Carter, Bodybuilding and Lifestyle Coach" />
+            <div>
+              <h3>John Carter</h3>
+              <p>Bodybuilding & Lifestyle Coach</p>
+              <span>8 years experience</span>
+              <a class="btn btn--small btn--ghost" href="#contact">Book Session</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Transformation gallery</p>
+          <h2>Proof forged in discipline.</h2>
+          <p>Visual stories from members who chose structure, coaching, and consistency.</p>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card reveal">
+            <img src="assets/gallery-strength.png" alt="Strength transformation" />
+            <div><strong>+42% Strength</strong><span>16-week barbell program</span></div>
+          </article>
+          <article class="gallery-card reveal">
+            <img src="assets/gallery-conditioning.png" alt="Conditioning transformation" />
+            <div><strong>-18 kg</strong><span>Conditioning and nutrition reset</span></div>
+          </article>
+          <article class="gallery-card reveal">
+            <img src="assets/gallery-physique.png" alt="Physique transformation" />
+            <div><strong>Lean Mass</strong><span>Hypertrophy coaching block</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section photos-section" id="photos">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="eyebrow">Photos</p>
+            <h2>Real training spaces. No distractions.</h2>
+          </div>
+          <p>
+            A clean, modern gym floor with serious equipment, practical lighting, and the atmosphere to stay focused.
+          </p>
+        </div>
+        <div class="photos-slider reveal" aria-label="EliteGym photo carousel">
+          <div class="photos-slider__viewport">
+            <div class="photos-slider__track" id="photosTrack">
+              <figure class="photo-slide is-active">
+                <img src="assets/photo-interior.png" alt="Modern gym interior with racks and benches" />
+                <figcaption>Gym Interior</figcaption>
+              </figure>
+              <figure class="photo-slide">
+                <img src="assets/photo-workout-area.png" alt="Workout turf area with conditioning equipment" />
+                <figcaption>Workout Area</figcaption>
+              </figure>
+              <figure class="photo-slide">
+                <img src="assets/photo-machines.png" alt="Strength machines and cable stations" />
+                <figcaption>Machines</figcaption>
+              </figure>
+              <figure class="photo-slide">
+                <img src="assets/photo-dumbbells.png" alt="Dumbbell and free weight area" />
+                <figcaption>Dumbbells</figcaption>
+              </figure>
+              <figure class="photo-slide">
+                <img src="assets/photo-reception.png" alt="Minimal gym reception desk" />
+                <figcaption>Reception</figcaption>
+              </figure>
+              <figure class="photo-slide">
+                <img src="assets/photo-exterior.png" alt="Gym exterior entrance at night" />
+                <figcaption>Entrance</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="photos-slider__controls">
+            <button class="slider-arrow" id="photoPrev" type="button" aria-label="Previous photo">‹</button>
+            <div class="slider-dots" id="photoDots" aria-label="Photo carousel navigation"></div>
+            <button class="slider-arrow" id="photoNext" type="button" aria-label="Next photo">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Members do the talking.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"<span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span> made training feel serious again. My deadlift climbed, my nutrition finally clicked, and the atmosphere is unreal."</p>
+            <h3>Amir K.</h3>
+            <span>Strength gain / 6 months</span>
+          </article>
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"The coaching is detailed and human. Sarah helped me lose weight without feeling lost or overwhelmed."</p>
+            <h3>Lena M.</h3>
+            <span>Fat loss / 22 kg</span>
+          </article>
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"It feels premium, but the real value is accountability. I train harder here than anywhere else."</p>
+            <h3>Nikola R.</h3>
+            <span>Performance / conditioning</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-panel reveal">
+          <div class="contact-copy">
+            <p class="eyebrow">Book a free consultation</p>
+            <h2>Your next phase starts here.</h2>
+            <p>
+              Tell us your goal and preferred training time. The <span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span> team will contact you with the right
+              membership path and coach recommendation.
+            </p>
+            <div class="contact-meta">
+              <span>Mon-Sun / 24 hours</span>
+              <span>Member consultations available daily</span>
+            </div>
+          </div>
+          <form class="booking-form" id="bookingForm">
+            <div class="form-row">
+              <label>
+                <span>Full name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                <span>Phone</span>
+                <input type="tel" name="phone" placeholder="+387 61 000 000" required />
+              </label>
+              <label>
+                <span>Fitness goal</span>
+                <select name="goal" required>
+                  <option value="">Select goal</option>
+                  <option>Build muscle</option>
+                  <option>Lose fat</option>
+                  <option>Improve conditioning</option>
+                  <option>Learn boxing</option>
+                  <option>Mobility and recovery</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              <span>Preferred time</span>
+              <input type="text" name="time" placeholder="Weekdays after 18:00" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Tell us what you want to change."></textarea>
+            </label>
+            <button class="btn btn--red" type="submit">Book Free Consultation</button>
+            <p class="success-message" id="successMessage" role="status">
+              Your free consultation request has been sent. <span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span> will contact you soon.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid footer-grid--minimal">
+        <div>
+          <h3><span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span></h3>
+          <p>
+            A premium gym for disciplined people chasing transformation, performance, and confidence.
+          </p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#about">About</a>
+          <a href="#programs">Programs</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#photos">Photos</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> <span class="brand-wordmark brand-wordmark--inline"><span>Elite</span><span>Gym</span></span>. All rights reserved.</p>
+        <p class="lucerna-credit">
+          <img alt="LucernaCode logo" id="lucernaLogo" />
+          <span>Website made by LucernaCode</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

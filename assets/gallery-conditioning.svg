@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500">
+  <rect width="620" height="500" fill="#0a0a0c"/><circle cx="170" cy="120" r="150" fill="#b30f1a" opacity=".2"/>
+  <path d="M66 392h488" stroke="#fff" stroke-opacity=".1" stroke-width="2"/><path d="M214 360c20-88 51-134 96-134s76 46 96 134z" fill="#19191d"/>
+  <circle cx="310" cy="143" r="50" fill="#30241f"/><path d="M228 206c50 25 106 26 164 0" stroke="#f02b35" stroke-width="12"/>
+  <path d="M137 360h346" stroke="#c9c9c3" stroke-opacity=".22" stroke-width="14"/><text x="30" y="70" fill="#fff" font-family="Impact, sans-serif" font-size="46">BURN</text>
+</svg>

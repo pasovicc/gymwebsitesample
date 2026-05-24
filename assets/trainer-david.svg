@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 460">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#252529"/><stop offset=".55" stop-color="#0b0b0d"/><stop offset="1" stop-color="#5e070d"/></linearGradient></defs>
+  <rect width="420" height="460" fill="url(#g)"/><circle cx="292" cy="88" r="118" fill="#b30f1a" opacity=".22"/>
+  <circle cx="210" cy="128" r="62" fill="#2d2321"/><path d="M122 430c16-120 51-184 88-184s72 64 88 184z" fill="#151519"/>
+  <path d="M93 430c20-103 59-156 117-156s97 53 117 156z" fill="#202025"/><path d="M116 430h188" stroke="#f02b35" stroke-width="7"/>
+  <path d="M150 128c18-52 93-69 125-18-34-4-72-10-125 18z" fill="#080809"/><text x="28" y="54" fill="#fff" font-family="Impact, sans-serif" font-size="38">DAVID</text>
+</svg>
